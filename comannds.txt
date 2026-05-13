@@ -1,0 +1,14 @@
+pratical 2
+
+javac *.java WssCalculator\*.java
+java CalcServer -ORBInitialPort 1050
+java CalcClient -ORBInitialPort 1050
+
+
+
+
+pratical 3 
+sudo apt update
+sudo apt install mpich
+mpicc sum_mpi.c -o sum_mpi
+mpirun -np 4 ./sum_mpi
